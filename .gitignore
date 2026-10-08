@@ -108,3 +108,16 @@ venv.bak/
 bin/
 build/
 lib/
+
+# ignore sela repo
+sella-repo/
+
+# Ignore notebook folder
+notebook/
+# pixi environments
+.pixi
+*.egg-info
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+*.conda
